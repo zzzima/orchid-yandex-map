@@ -1,0 +1,48 @@
+{
+    "name": "zima/orchid-yandex-map",
+    "description": "Yandex map for site",
+    "keywords": [
+        "laravel"
+    ],
+    "license": "MIT",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Zima",
+            "email": "zzma@inbox.ru",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0",
+        "orchid/platform": "^14.44"
+    },
+    "require-dev": {
+        "krok/laravel-pint": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zima\\YandexMap\\": "src/"
+        }
+    },
+    "suggest": {
+        "orchid/platform": "Enable orchid platform support"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zima\\YandexMap\\YandexMapServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "pint": "pint --config=vendor/krok/laravel-pint/src/pint.json",
+        "cs": [
+            "@pint"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
